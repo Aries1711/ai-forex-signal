@@ -53,4 +53,4 @@ This is a personal research project. Not financial advice. The author accepts no
 
 ## License
 
-MIT (or your preferred license — TBD)
+MIT
